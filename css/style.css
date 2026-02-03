@@ -1,0 +1,308 @@
+:root {
+    /* Identity Colors */
+    --primary-color: #e61414;
+    --primary-hover: #c11212;
+    --secondary-color: #7f7f90;
+    --accent-color: #37373f;
+    /* Background Colors */
+    --bg-color: white;
+    --bg-icon: #ffffff4d;
+    --record-bg: #eeeeee;
+    /* Text Colors */
+    --text-light: white;
+    --text-: black;
+    --text-hover: black;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: "Open Sans", sans-serif;
+    padding-top: 70px;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    padding: 20px 5px;
+    width: 100%;
+    margin: 0px auto;
+}
+
+section {
+    min-height: 100vh;
+    
+
+}
+
+li {
+    list-style: none;
+}
+
+/* start nav*/
+nav {
+    z-index: 99;
+    width: 100%;
+    box-shadow: 0px 0px 14px 0px #0000001b;
+    background-color: var(--bg-color) !important;
+}
+
+.heading span {
+    font-size: 40px;
+    color: var(--text);
+    position: relative;
+
+}
+
+.heading .navbar-brand::after {
+    content: "";
+    position: absolute;
+    top: 35px;
+    right: -5px;
+    border-radius: 50%;
+    width: 5px;
+    height: 5px;
+    background-color: var(--primary-color);
+}
+
+.collapse .navbar-nav {
+    font-size: 20px;
+
+}
+
+.navbar-nav .nav-item {
+    position: relative;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.navbar-nav .nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 3px;
+    background-color: var(--primary-hover);
+    transition: width 0.5s ease;
+
+
+}
+
+.navbar-nav :hover::after {
+    width: 100%;
+}
+
+.navbar-nav .nav-item:hover {
+    color: var(--text-hover);
+
+}
+
+/* end nav*/
+
+/* start chefs*/
+
+.chefs-details {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    font-family: "open sans";
+
+}
+
+.chefs-details h3 {
+    margin-top: 80px;
+    font-size: 16px;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.chefs-details h2 {
+    font-family: "Amatic SC", cursive;
+    font-size: 40px;
+}
+
+.chefs-details h2 span {
+    color: var(--primary-color);
+}
+
+.cards .card {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    font-family: "open sans";
+    box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: all 0.4s;
+    background-color: var(--bg-color) !important;
+    color: var(--text);
+}
+
+.cards .card h3 {
+    font-weight: bold;
+    font-size: 18.72px;
+    margin-bottom: 0px;
+}
+
+.cards .card span,
+p {
+    font-size: 16px;
+}
+
+.cards .card .social-icons {
+    position: absolute;
+    top: 10px;
+    right: -50px;
+    color: var(--accent-color);
+    background-color: var(--bg-icon);
+    border-radius: 10px;
+    transition: all 1s;
+    padding: 10px;
+}
+
+.cards .card:hover .social-icons {
+    right: 15px;
+}
+
+.cards .card:hover {
+    transform: scale(1.1, 1.1);
+}
+
+/* end chefs*/
+
+/* start contact */
+
+.contact-details {
+    text-align: center;
+    padding: 20px;
+    padding-bottom: 20px;
+    font-family: "open sans";
+
+}
+
+.contact-details h3 {
+    margin-top: 80px;
+    font-size: 16px;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.contact-details h2 {
+    font-family: "Amatic SC", cursive;
+    font-size: 40px;
+}
+
+.contact-details span {
+    color: var(--primary-color);
+}
+
+.contact-records {
+    margin: 20px 0;
+}
+
+.record {
+    width: 49%;
+    background-color: var(--record-bg) !important;
+
+}
+
+.record .text {
+    padding-top: 10px;
+    padding-left: 10px;
+
+}
+
+.record h3 {
+    font-size: 18px;
+    margin-bottom: 0;
+    color: var(--text);
+    font-weight: bold;
+}
+
+.record p {
+    font-size: 16px;
+    color: var(--text);
+
+}
+
+.record .icon {
+    color: var(--bg-color);
+    font-size: 20px;
+    position: relative;
+    z-index: 99;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.record .icon::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    transform: translate(-65%, -50%);
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.personal-info {
+    padding: 18px;
+    box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(228, 222, 222, 0.979)
+}
+
+.personal-info input {
+    padding: 20px;
+
+}
+
+.personal-info .name {
+    width: 49%;
+}
+
+.personal-info .email {
+    width: 49%;
+}
+
+.subject {
+    margin: 20px 0;
+    width: 100%;
+}
+
+textarea {
+    width: 100%;
+
+}
+
+.personal-info input:focus,
+.personal-info textarea:focus {
+    border: 2px solid var(--primary-color) !important;
+    outline: none;
+}
+.personal-info button {
+    margin: 20px auto;
+    border-radius: 30px;
+    background-color: var(--primary-color);
+    padding: 15px 25px;
+    color: var(--text-light);
+    font-size: 17px;
+    border: 1px solid var(--primary-color);
+
+}
+
+/* end contact */

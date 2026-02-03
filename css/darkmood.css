@@ -1,0 +1,116 @@
+/* root */
+body:has(#dark-mode-toggle:checked) {
+    /* Identity Colors */
+    --primary-color-dark: #c17e1f;
+    --primary-hover-dark: #c17e1f;
+    --secondary-color: black;
+    --main-light-bg: #252525;
+    --accent-color: #adadad;
+    --bg-icon: #ffffff4d;
+    /* Text Colors */
+    --text-color: white;
+    --text-hover: white;
+}
+
+/* moon and sun checked */
+.moon {
+    display: inline-block;
+}
+
+.sun {
+
+    display: none;
+}
+
+body:has(#dark-mode-toggle:checked) .moon {
+    display: none;
+}
+
+body:has(#dark-mode-toggle:checked) .sun {
+    display: inline-block;
+    color: var(--text-color);
+}
+
+.dark-mode-label {
+    font-size: 25px;
+}
+
+/* nav section color */
+body:has(#dark-mode-toggle:checked) .navbar {
+    background-color: var(--secondary-color) !important;
+}
+
+/* chefs and contact section color */
+
+body:has(#dark-mode-toggle:checked) .Chefs,
+body:has(#dark-mode-toggle:checked) .Contact {
+    background-color: var(--main-light-bg) !important;
+}
+
+/* after/before/button color */
+body:has(#dark-mode-toggle:checked) .heading .navbar-brand::after,
+body:has(#dark-mode-toggle:checked) .navbar-nav .nav-item::after,
+body:has(#dark-mode-toggle:checked) .record .icon::before,
+body:has(#dark-mode-toggle:checked) .personal-info button {
+    background-color: var(--primary-color-dark) !important;
+    color: var(--text-color) !important;
+
+}
+
+/* heading color in dark */
+body:has(#dark-mode-toggle:checked) .navbar .heading span {
+    color: var(--text-color) !important;
+}
+
+/* nav item color in dark */
+body:has(#dark-mode-toggle:checked) .navbar-nav .nav-item {
+    color: var(--accent-color);
+}
+
+/* light hover for nav item */
+body:has(#dark-mode-toggle:checked) .navbar-nav .nav-item:hover {
+    color: var(--text-hover) !important;
+}
+
+/* chefs & contact span */
+body:has(#dark-mode-toggle:checked) .chefs-details h2 span,
+body:has(#dark-mode-toggle:checked) .contact-details span {
+    color: var(--primary-color-dark) !important;
+}
+
+/* chefs & contact & record  h3 */
+body:has(#dark-mode-toggle:checked) .chefs-details h3,
+body:has(#dark-mode-toggle:checked) .contact-details h3,
+body:has(#dark-mode-toggle:checked) .record h3 {
+    color: var(--accent-color);
+
+}
+
+/* chefs & contact  h2  &record p*/
+body:has(#dark-mode-toggle:checked) .chefs-details h2,
+body:has(#dark-mode-toggle:checked) .contact-details h2,
+body:has(#dark-mode-toggle:checked) .record p {
+    color: var(--text-color);
+}
+
+
+body:has(#dark-mode-toggle:checked) .personal-info input:focus,
+body:has(#dark-mode-toggle:checked) textarea:focus,
+body:has(#dark-mode-toggle:checked) .personal-info button {
+    border: 2px solid var(--primary-color-dark) !important;
+}
+
+/* record */
+body:has(#dark-mode-toggle:checked) .record {
+    background-color: var(--secondary-color) !important;
+}
+
+/* cards  */
+body:has(#dark-mode-toggle:checked) .card {
+    color: var(--secondary-color);
+}
+
+body:has(#dark-mode-toggle:checked) .cards .card .social-icons {
+    background-color: var(--bg-icon);
+    color: var(--main-light-bg);
+}

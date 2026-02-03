@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mealify project</title>
+    <!-- fontawsem css link -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- bootstrap css link -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- main style link -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- dark mood style -->
+    <link rel="stylesheet" href="./css/darkmood.css">
+</head>
+
+<body>
+    <main>
+
+        <!--********************************************************************************************************-->
+        <!--****************************************   nav section  ************************************************-->
+
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container ">
+
+                <div class="heading">
+
+                    <div class="container-fluid"> <span class="navbar-brand mb-0 h2">Mealify</span> </div>
+
+                </div>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav  mx-auto mb-2 mb-lg-0 gap-2">
+                        <li class="nav-item"> <a class="nav-link " aria-current="page" href="#Home">Home</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#Chefs">Chefs</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#Gallery">Gallery</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#Contact">Contact</a> </li>
+                    </ul>
+                </div>
+                <div class="right-group-icon d-flex align-items-center ">
+                    <div class="icon ">
+                        <input type="checkbox" id="dark-mode-toggle" hidden>
+                        <label for="dark-mode-toggle" class="dark-mode-label">
+                            <div class="moon"><i class="fa-solid fa-moon moon-icon"></i></div>
+                            <div class="sun"><i class="fa-solid fa-sun"></i></div>
+                        </label>
+                        
+                    </div>
+                    <!-- when make the screen small it show this -->
+                    <div class="navbar-toggler" id="navbar-toggler">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </nav>
+        <!-- end nav section -->
+
+
+        <!--********************************************************************************************************-->
+        <!--****************************************  chefs section ************************************************-->
+
+        <section class="Chefs bg-white" id="Chefs">
+            <div class="container">
+                <div class="row">
+                    <div class="chefs-details">
+                        <h3>Chefs</h3>
+                        <h2>Our <span>Proffesional</span> Chefs</h2>
+                    </div>
+                    <div class="cards d-flex justify-content-center gap-5">
+                        <div class="card">
+                            <img src="./ASSEST/chefs-1.jpg" class="card-img-top" alt="chef-1">
+                            <div class="card-body">
+                                <h3 class="card-text">Walter White</h3>
+                                <span>Master Chef</span>
+                                <p>
+                                    Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur ipsa quae
+                                    aut.
+                                    Ipsum exercitationem iure minima enim corporis et voluptate.</h3>
+                            </div>
+                            <div class=" social-icons d-flex flex-column gap-2">
+                                <i class="fa-brands fa-twitter"></i>
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <i class="fa-brands fa-linkedin"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="./ASSEST/chefs-2.jpg" class="card-img-top" alt="chef-2">
+                            <div class="card-body">
+                                <h3 class="card-text">Sarah Jhonson</h3>
+                                <span>Master Chef</span>
+                                <p>
+                                    Quo esse repellendus quia id. Est eum et accusantium pariatur fugit nihil minima
+                                    suscipit corporis. Voluptate sed quas reiciendis animi neque sapiente.</h3>
+                            </div>
+                            <div class=" social-icons d-flex flex-column gap-2">
+                                <i class="fa-brands fa-twitter"></i>
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <i class="fa-brands fa-linkedin"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="./ASSEST/chefs-3.jpg" class="card-img-top" alt="chef-3">
+                            <div class="card-body">
+                                <h3 class="card-text">William Anderson</h3>
+                                <span>Master Chef</span>
+                                <p> Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae
+                                    deserunt. Voluptates enim aut architecto porro aspernatur molestiae modi.</h3>
+                            </div>
+                            <div class=" social-icons d-flex flex-column gap-2">
+                                <i class="fa-brands fa-twitter"></i>
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <i class="fa-brands fa-linkedin"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+        </section>
+        <!-- end chefs section -->
+
+        <!--********************************************************************************************************-->
+        <!--****************************************   contact section  ************************************************-->
+
+        <section class="Contact bg-white" id="Contact">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-details  ">
+                        <h3>CONTACT</h3>
+                        <h2>Need Help ?<span>Contact Us</span></h2>
+
+                    </div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1536862.8990009206!2d-74.364216!3d41.206833!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2ff6e3c97a60b%3A0x6aecdf55c7a5052!2sMEAL!5e0!3m2!1sen!2sus!4v1768894081515!5m2!1sen!2sus"
+                        width="500" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+
+                    </iframe>
+                    <div class="contact-records d-flex flex-wrap gap-3 ">
+                        <div class="record d-flex  py-2 px-3">
+                            <div class="icon py-3">
+                                <i class="fa-solid fa-map"></i>
+                            </div>
+                            <div class="text ">
+                                <h3>Our Adress</h3>
+                                <p>A108 Adam Street, New York, NY 535022</p>
+                            </div>
+                        </div>
+                        <div class="record d-flex py-2 px-3">
+                            <div class="icon py-3">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div class="text">
+                                <h3>Email Us</h3>
+                                <p>
+                                    contact@example.com</p>
+                            </div>
+                        </div>
+                        <div class="record d-flex py-2 px-3">
+                            <div class="icon py-3">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="text">
+                                <h3>Call Us</h3>
+                                <p>+1 5589 55488 55</p>
+                            </div>
+                        </div>
+                        <div class="record d-flex py-2 px-3">
+                            <div class="icon py-3">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                            <div class="text">
+                                <h3>Opening Hours</h3>
+                                <p>Mon-Sat: 11AM - 23PM; Sunday : Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="personal-info d-flex justify-content-between  flex-wrap ">
+                        <input class="name" type="text" placeholder="Your Name">
+                        <input class="email" type="text" placeholder="Your E-mail">
+                        <input class="subject" type="text" placeholder="Your subject">
+                        <textarea name="" id="" cols="30" rows="10"></textarea>
+                        <button>Send Message</button>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+        <!-- end contact section -->
+
+
+    </main>
+
+
+
+    <!-- fontawsem java link -->
+    <script src="./js/all.min.js"></script>
+    <!-- bootstrap java link -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
